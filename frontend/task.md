@@ -1,0 +1,16 @@
+# Frontend
+- Register
+    - Formular register - nume, alte informații relevante, username/email + parolă/validare parolă (trebuie să funcționeze apoi login-ul) – 4 puncte
+- Routing
+    - NavBar - minim 3 pagini (în afara de cele din scheletul de cod) – 4 puncte
+- Table views
+    - Două pagini cu tabele sau liste paginate, cu minim 4 coloane/4 câmpuri cu informații afișate fiecare – 4 puncte
+    - Căutare – 3 puncte
+    - Paginare – 2 puncte
+- Add/Edit/Delete date (pentru fiecare tabel/listă)
+    - Adăugare intrare – 2 puncte
+    - Editare intrare – 2 puncte
+    - Ștergere intrare – 2 puncte
+    - Modală/dialog de confirmare (la ștergere) – 2 puncte
+- Formular feedback
+    - Un formular de feedback de la utilizatori (legat cu backend-ul) cu cel puțin un select, un buton radio, un checkbox și o căsuță de text - 5 puncte
