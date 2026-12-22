@@ -16,3 +16,8 @@ In order to run the application you need to have maven installed (https://maven.
 mvn clean install
 mvn spring-boot:run
 ```
+
+The JWT keys are read from the environment, so set them before starting (Base64, at least 64 bytes; `openssl rand -base64 64 | tr -d '\n'`):
+
+- `TOKEN_SECRET`, `JWT_SECRET` (required)
+- `MAIL_USERNAME`, `MAIL_PASSWORD` (optional, SMTP credentials)
